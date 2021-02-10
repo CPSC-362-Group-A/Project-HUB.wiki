@@ -1,0 +1,1 @@
+We have four development cycles for this project, called Iterations. As of February 10th, Iteration 1 has begun. 
